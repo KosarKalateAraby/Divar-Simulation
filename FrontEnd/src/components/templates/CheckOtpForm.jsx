@@ -29,9 +29,14 @@ function CheckOtpForm({ code, setCode, setStep, mobile }) {
   };
 
   return (
-    <form onSubmit={submitHandler}>
-      <p>تائید کد اس‌ام‌اس شده</p>
-      <span>کد پیامک‌‌‌ شده به شماره «{mobile}» را وارد نمایید</span>
+    <form
+      onSubmit={submitHandler}
+      className="max-w-lg m-auto flex flex-col mt-24 border border-gray-300 rounded-md p-8"
+    >
+      <p className="text-xl font-normal mb-5">تائید کد اس‌ام‌اس شده</p>
+      <span className="text-gray-600 text-sm mb-5">
+        کد پیامک‌‌‌ شده به شماره «{mobile}» را وارد نمایید
+      </span>
       <label htmlFor="input"> کد تائید را وارد کنید</label>
       <input
         type="text"
@@ -39,9 +44,20 @@ function CheckOtpForm({ code, setCode, setStep, mobile }) {
         placeholder="کد تائید"
         value={code}
         onChange={(e) => setCode(e.target.value)}
+        className="p-1.5 border border-gray-300 rounded-md mt-2.5 mb-5"
       />
-      <button type="submit">ورود</button>
-      <button onClick={() => setStep(1)}>تغییر شماره موبایل</button>
+      <button
+        type="submit"
+        className="w-25 px-2.5 py-1.5 border-none bg-[#a62626] text-white rounded-md cursor-pointer text-sm"
+      >
+        ورود
+      </button>
+      <button
+        onClick={() => setStep(1)}
+        className="bg-white text-[#a62626] border border-[#a62626] w-37.5 mt-8 rounded-md p-1.5 text-sm"
+      >
+        تغییر شماره موبایل
+      </button>
     </form>
   );
 }
