@@ -4,7 +4,7 @@ export const paths = [
   "components",
   "configs",
   "constants",
-  "layout",
+  "layouts",
   "pages",
   "router",
   "services",

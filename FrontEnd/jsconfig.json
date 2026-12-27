@@ -7,7 +7,7 @@
       "src/components/*": ["src/components/*"],
       "src/configs/*": ["src/configs/*"],
       "src/constants/*": ["src/constants/*"],
-      "src/layout/*": ["src/layout/*"],
+      "src/layout/*": ["src/layouts/*"],
       "src/pages/*": ["src/pages/*"],
       "src/router/*": ["src/router/*"],
       "src/services/*": ["src/services/*"],
