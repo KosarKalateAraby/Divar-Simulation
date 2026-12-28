@@ -2,13 +2,26 @@ import { Link } from "react-router-dom";
 
 function Header() {
   return (
-    <Header>
+    <header>
       <div>
         <Link to="/">
           <img src="divar.svg" alt="Divar-Logo" />
         </Link>
+        <span>
+          <img src="location.svg" />
+          <p>تهران</p>
+        </span>
       </div>
-    </Header>
+      <div>
+        <Link to="/auth">
+          <span>
+            <img src="profile.svg" />
+            <p>دیوار من</p>
+          </span>
+        </Link>
+        <Link to="/dashboard">ثبت آگهی</Link>
+      </div>
+    </header>
   );
 }
 
