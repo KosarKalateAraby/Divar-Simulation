@@ -1,7 +1,7 @@
-import Router from "./router/Router";
+import Router from "router/Router";
 import { BrowserRouter } from "react-router-dom";
-import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 
 import defaultOptions from "configs/reactQuery";
 import Layout from "layouts/Layout";

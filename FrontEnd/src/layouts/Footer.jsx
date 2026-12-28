@@ -1,7 +1,9 @@
 function Footer() {
   return (
-    <div>Footer</div>
-  )
+    <footer>
+      <p>❤Developed By Kosar</p>
+    </footer>
+  );
 }
 
-export default Footer
+export default Footer;
