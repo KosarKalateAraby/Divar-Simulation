@@ -5,7 +5,7 @@ function Layout({children}) {
   return (
     <>
       <Header />
-      <div className="min-h-screen">{children}</div>
+      <div className="min-h-screen p-3">{children}</div>
       <Footer/>
     </>
   );

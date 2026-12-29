@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 
 function Header() {
   return (
-    <header className="flex justify-between items-center border-b-2 border-[rgb(234,234,234)]">
+    <header className="flex justify-between items-center border-b-2 border-[rgb(234,234,234)] p-2.5">
       <div className="flex">
         <Link to="/">
           <img src="divar.svg" alt="Divar-Logo" className="w-11 ml-10" />
